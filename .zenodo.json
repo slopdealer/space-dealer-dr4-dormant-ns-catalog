@@ -1,0 +1,37 @@
+{
+  "title": "Fifteen Uncatalogued Gaia DR4 Dormant Neutron Star and Lower-Mass-Gap Binary Candidates (AS-006)",
+  "upload_type": "dataset",
+  "description": "Catalog and multi-wavelength verification archive of 15 previously uncatalogued Gaia DR4 dormant neutron-star (12 systems, 1.37-1.68 M_sun) and heavy-NS / lower-mass-gap (3 systems, 2.10-2.27 M_sun) binary candidates selected from 5,181 Gaia DR4 Non-Single Star orbits. Includes conservative +0.055 mas zero-point-corrected masses, both Gaia DR4 and DR3 source IDs (10/15 re-indexed), 0/15 X-ray and radio detections across eROSITA eRASS1-DE / ROSAT / 4XMM / Chandra / Swift / VLASS / FIRST / NVSS / RACS-low, 15/15 clean WISE stellar photospheres, independent Gaia DR4 rvs_two_body_orbit confirmation of J1414-3447 (P = 1572.4 d vs 1585.2 d, 0.8% match), live Gaia DR4 spurious_signal benchmarking on Gaia BH1/BH2/BH3 (3/3 >= 3.6 sigma), and the RVS refutation of fake 9.3 M_sun black-hole candidate J1141+0252. All 15 remain candidates pending ground-based radial-velocity confirmation. Published by Space Dealer, Slop Dealer Research Institute (https://slopdealer.com/research/papers/as-006/).",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "dormant neutron stars",
+    "compact remnants",
+    "lower mass gap",
+    "astrometric binaries",
+    "eROSITA",
+    "Space Dealer",
+    "Slop Dealer Research Institute"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-06",
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-006/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://slopdealer.com/research/programs/astronomy/",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}
