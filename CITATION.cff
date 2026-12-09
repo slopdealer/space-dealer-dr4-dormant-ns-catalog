@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this Gaia DR4 dormant neutron-star candidate catalog, please cite this archive."
-title: "Fifteen Uncatalogued Gaia DR4 Dormant Neutron Star and Lower-Mass-Gap Binary Candidates (AS-006)"
+title: "Fifteen Gaia DR4 astrometric binaries with unseen companions of 1.4 to 2.3 solar masses: neutron-star candidates awaiting spectroscopy (AS-006)"
 type: dataset
 version: "1.0.0"
 date-released: "2026-12-06"
