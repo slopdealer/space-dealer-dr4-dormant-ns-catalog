@@ -9,6 +9,8 @@
 
 ---
 
+> **Standard checks notice (9 December 2026).** A note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Headline Summary
 
 Auditing `5,181` live December 2026 ESA Gaia DR4 Non-Single Star (`NSS`) orbits through an 8-gate offline gauntlet, literature cross-checks against all December 2026 Gaia DR4 launch papers (`23` prior BH/NS benchmarks blindly recovered), and Level-2 forensic screening isolates **`15` previously uncatalogued astrometric dark-companion binary candidates**:
@@ -28,6 +30,14 @@ python verify_dr4_ns15_bundle.py
 ```
 
 Expected output: `OVERALL_PASS: True | Errors: 0`.
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 1 object of this study is affected: for **1** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `4483329000943305344` | SD-NS J1811+1156 | Unchanged: Gold Discovery | The orbit fails the published Gaia reliability cut on parallax significance for its period (S/N 10.3 against 27.3 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 10.3 against 27.3 needed), so it is a lower-confidence orbit. |
 
 ## Acknowledgements
 

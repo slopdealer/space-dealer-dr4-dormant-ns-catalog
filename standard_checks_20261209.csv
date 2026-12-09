@@ -1,0 +1,2 @@
+gaia_dr4_source_id,name_in_study,status_before,status_now,status_changed,note
+4483329000943305344,SD-NS J1811+1156,Gold Discovery,Gold Discovery,no,"The orbit fails the published Gaia reliability cut on parallax significance for its period (S/N 10.3 against 27.3 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 10.3 against 27.3 needed), so it is a lower-confidence orbit."
