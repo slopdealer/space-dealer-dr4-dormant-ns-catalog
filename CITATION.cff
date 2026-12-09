@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this Gaia DR4 dormant neutron-star candidate catalog, please cite this archive."
 title: "Fifteen Gaia DR4 astrometric binaries with unseen companions of 1.4 to 2.3 solar masses: neutron-star candidates awaiting spectroscopy (AS-006)"
 type: dataset
-version: "1.0.0"
-date-released: "2026-12-06"
+version: "1.1.0"
+date-released: "2026-12-09"
 license: "MIT"
 url: "https://slopdealer.com/research/papers/as-006/"
 authors:

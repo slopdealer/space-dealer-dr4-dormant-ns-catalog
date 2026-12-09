@@ -1,7 +1,7 @@
 {
   "title": "Fifteen Gaia DR4 astrometric binaries with unseen companions of 1.4 to 2.3 solar masses: neutron-star candidates awaiting spectroscopy (AS-006)",
   "upload_type": "dataset",
-  "description": "Catalog and multi-wavelength verification archive of 15 previously uncatalogued Gaia DR4 dormant neutron-star (12 systems, 1.37-1.68 M_sun) and heavy-NS / lower-mass-gap (3 systems, 2.10-2.27 M_sun) binary candidates selected from 5,181 Gaia DR4 Non-Single Star orbits. Includes conservative +0.055 mas zero-point-corrected masses, both Gaia DR4 and DR3 source IDs (10/15 re-indexed), 0/15 X-ray and radio detections across eROSITA eRASS1-DE / ROSAT / 4XMM / Chandra / Swift / VLASS / FIRST / NVSS / RACS-low, 15/15 clean WISE stellar photospheres, independent Gaia DR4 rvs_two_body_orbit confirmation of J1414-3447 (P = 1572.4 d vs 1585.2 d, 0.8% match), live Gaia DR4 spurious_signal benchmarking on Gaia BH1/BH2/BH3 (3/3 >= 3.6 sigma), and the RVS refutation of fake 9.3 M_sun black-hole candidate J1141+0252. All 15 remain candidates pending ground-based radial-velocity confirmation. Published by Space Dealer, Slop Dealer Research Institute (https://slopdealer.com/research/papers/as-006/).",
+  "description": "A screen of 5,181 Gaia DR4 non-single-star orbits leaves 15 astrometric binaries whose unseen companions have catalogue masses of about 1.37 to 1.68 solar masses (12 systems) and 2.1 to 2.3 solar masses (3 systems), with no X-ray or radio counterpart and normal infrared colours. Those checks rule out bright accreting systems but not the main ordinary alternative, an inner pair of white dwarfs in a triple, and the heavier masses depend on a single parallax zero-point correction. At least three of the stars already had Gaia DR3 orbit or acceleration solutions, and the earlier statement that 10 of 15 changed source_id between DR3 and DR4 was a rounding error. One star, J1414-3447, has a Gaia DR4 spectroscopic orbit at the same period, which corroborates the binary but not the companion mass; ground-based velocities are needed for all 15. Version 1.1.0 (2026-12-09) carries the revised title and summary and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-006/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -20,8 +20,8 @@
   ],
   "license": "MIT",
   "access_right": "open",
-  "version": "1.0.0",
-  "publication_date": "2026-12-06",
+  "version": "1.1.0",
+  "publication_date": "2026-12-09",
   "related_identifiers": [
     {
       "identifier": "https://slopdealer.com/research/papers/as-006/",
