@@ -1,5 +1,7 @@
 # Fifteen Gaia DR4 astrometric binaries with unseen companions of 1.4 to 2.3 solar masses: neutron-star candidates awaiting spectroscopy (AS-006)
 
+Zenodo DOI (latest version): [10.5281/zenodo.24930360](https://doi.org/10.5281/zenodo.24930360)
+
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Brand:** Space Dealer · Slop Dealer Research Institute  
