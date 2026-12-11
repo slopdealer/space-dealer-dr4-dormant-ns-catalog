@@ -1,7 +1,7 @@
 {
   "title": "Fifteen Gaia DR4 astrometric binaries with unseen companions of 1.4 to 2.3 solar masses: neutron-star candidates awaiting spectroscopy (AS-006)",
   "upload_type": "dataset",
-  "description": "A screen of 5,181 Gaia DR4 non-single-star orbits leaves 15 astrometric binaries whose unseen companions have catalogue masses of about 1.37 to 1.68 solar masses (12 systems) and 2.1 to 2.3 solar masses (3 systems), with no X-ray or radio counterpart and normal infrared colours. Those checks rule out bright accreting systems but not the main ordinary alternative, an inner pair of white dwarfs in a triple, and the heavier masses depend on a single parallax zero-point correction. At least three of the stars already had Gaia DR3 orbit or acceleration solutions, and the earlier statement that 10 of 15 changed source_id between DR3 and DR4 was a rounding error. One star, J1414-3447, has a Gaia DR4 spectroscopic orbit at the same period, which corroborates the binary but not the companion mass; ground-based velocities are needed for all 15. Version 1.1.0 (2026-12-09) carries the revised title and summary and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-006/",
+  "description": "A screen of 5,181 Gaia DR4 non-single-star orbits leaves 15 astrometric binaries whose unseen companions have catalogue masses of about 1.37 to 1.68 solar masses (12 systems) and 2.1 to 2.3 solar masses (3 systems), with no X-ray or radio counterpart and normal infrared colours. Those checks rule out bright accreting systems but not the main ordinary alternative, an inner pair of white dwarfs in a triple, and the heavier masses depend on a single parallax zero-point correction. At least three of the stars already had Gaia DR3 orbit or acceleration solutions, and the earlier statement that 10 of 15 changed source_id between DR3 and DR4 was a rounding error. One star, J1414-3447, has a Gaia DR4 spectroscopic orbit at the same period, which corroborates the binary but not the companion mass; ground-based velocities are needed for all 15. Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 5 objects are now listed as independent recoveries, because they were reported earlier by other researchers or already have the same orbit in Gaia DR3; 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-006/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -20,8 +20,8 @@
   ],
   "license": "MIT",
   "access_right": "open",
-  "version": "1.1.0",
-  "publication_date": "2026-12-09",
+  "version": "1.2.0",
+  "publication_date": "2026-12-11",
   "related_identifiers": [
     {
       "identifier": "https://slopdealer.com/research/papers/as-006/",

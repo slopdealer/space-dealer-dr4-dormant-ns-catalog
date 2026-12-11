@@ -11,6 +11,8 @@
 
 > **Standard checks notice (9 December 2026).** A note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 5 objects are now listed as independent recoveries, because they were reported earlier by other researchers or already have the same orbit in Gaia DR3; 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Headline Summary
 
 Auditing `5,181` live December 2026 ESA Gaia DR4 Non-Single Star (`NSS`) orbits through an 8-gate offline gauntlet, literature cross-checks against all December 2026 Gaia DR4 launch papers (`23` prior BH/NS benchmarks blindly recovered), and Level-2 forensic screening isolates **`15` previously uncatalogued astrometric dark-companion binary candidates**:
@@ -38,6 +40,21 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | Gaia DR4 source ID | Name in this study | Status | Note |
 | --- | --- | --- | --- |
 | `4483329000943305344` | SD-NS J1811+1156 | Unchanged: Gold Discovery | The orbit fails the published Gaia reliability cut on parallax significance for its period (S/N 10.3 against 27.3 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 10.3 against 27.3 needed), so it is a lower-confidence orbit. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 5 objects are now listed as independent recoveries, because they were reported earlier by other researchers or already have the same orbit in Gaia DR3; 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `1319279645410447744` | SD-NS J1615+3055 | **Known Object (Independent Recovery)** (was Gold Discovery) | Already reported as a dormant neutron-star or mass-gap companion candidate by Paliwal (2026, Zenodo doi:10.5281/zenodo.24764959, 3 December 2026) and Kadlec (2026, Zenodo doi:10.5281/zenodo.24805011, 4 December 2026), before this study was released on 6 December 2026. |
+| `3557553645007308800` | SD-NS J1055-1522 | **Known Object (Independent Recovery)** (was Gold Discovery) | Already reported as an astrometry-only dark-companion candidate of about 1.3 solar masses by Badul (2026, Zenodo doi:10.5281/zenodo.24825014, 4 December 2026), before this study was released on 6 December 2026. |
+| `3723361785181985280` | SD-NS J1358+0838 | **Known Object (Independent Recovery)** (was Gold Discovery) | Already reported as a dark-companion candidate by Paliwal (2026, Zenodo doi:10.5281/zenodo.24764959, 3 December 2026) and Kadlec (2026, Zenodo doi:10.5281/zenodo.24805011, 4 December 2026), before this study was released on 6 December 2026. Myung (2026, Zenodo doi:10.5281/zenodo.24892993) published an independent study of the same system later on 6 December. |
+| `4483329000943305344` | SD-NS J1811+1156 | **Known Object (Independent Recovery)** (was Gold Discovery) | Already reported as a dormant neutron-star or mass-gap companion candidate by Paliwal (2026, Zenodo doi:10.5281/zenodo.24764959, 3 December 2026), before this study was released on 6 December 2026. |
+| `6122754817101580672` | SD-NS J1414-3447 | **Known Object (Independent Recovery)** (was Gold Discovery) | Already reported as a dark-companion candidate by Kadlec (2026, Zenodo doi:10.5281/zenodo.24805011, 4 December 2026), before this study was released on 6 December 2026. The agreement between the Gaia RVS orbital period and the astrometric period is reported here. |
+| `385813373148274688` | SD-NS J0022+4506 | Gold Discovery | Ranaivomanana et al. (2025) list this star in the region between the main sequence and the white dwarf sequence. Its Gaia DR3 parallax (2.64 mas, about 380 pc, RUWE 3.4) places it there, while this study used about 590 pc. The distance changes both masses, so the result is unresolved. |
 
 ## Acknowledgements
 
